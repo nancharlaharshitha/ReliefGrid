@@ -1,0 +1,33 @@
+# Java / Maven
+backend/target/
+*.class
+*.jar
+*.log
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local secrets & runtime uploads
+.env
+.env.local
+backend/data/
+frontend/.env.*
+!.env.example
+
+# Hosting link state
+.netlify/
+frontend/.netlify/
+.vercel/
+frontend/.vercel/
